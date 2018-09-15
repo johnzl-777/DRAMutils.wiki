@@ -12,4 +12,6 @@ It has very simple functions that allow an individual to read, write, and refres
 Its design is intentionally small and compact to allow other user to understand its principle of operations with ease and allow for greater modification in the future.
 
 ## Is DRAMutils still actively developed?
-DRAMutils development is no longer ongoing. The project is hosted here with the hopes that the knowledge gained may prove useful to other tinkerers and developers alike.  
+DRAMutils development is no longer ongoing. I originally built DRAMutils with the intent of teaching myself the principles of DRAM operation.
+
+The project is hosted here with the hopes that the knowledge gained may prove useful to other tinkerers and developers alike.  
