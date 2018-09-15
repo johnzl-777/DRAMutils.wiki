@@ -1,5 +1,3 @@
-#DIP DRAM Explained
-
 The information below gives a brief description of the DRAM chip in question that DRAMutils is based on.
 
 ## Chip Layout
@@ -18,4 +16,5 @@ The chip in question is the Hitachi HM50256-15 which has:
 * 1 Vss (GND) pin
 
 The exact layout of the pins can be seen in the image below:
-![DRAM pins](Project-Images/DRAM-chip-layout.png)
+
+[[Project-Images/DRAM_chip_layout.png]]
